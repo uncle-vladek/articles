@@ -1,4 +1,4 @@
-## MATHEMAGIC
+### MATHEMAGIC
 
 **By Uncle Vladek**
 
