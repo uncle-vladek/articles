@@ -1,12 +1,12 @@
-# MATHEMAGIC
+## MATHEMAGIC
 
-By Uncle Vladek
+**By Uncle Vladek**
 
-(CC0) No rights reserved, content dedicated to public domain.
+**(CC0) No rights reserved, content dedicated to public domain.**
 
 One of the most valuable books I've read in the past fifty years turned out to be David Bessis's *Mathematica: A Secret World of Intuition and Curiosity*. Despite its title, the book is primarily about epistemology, not mathematics. Bessis quotes extensively from Grothendieck's *Récoltes et Semailles* (*Harvests and Sowings*), so naturally I rushed off to read that book too. But I must admit that I learned far more about Grothendieck's ideas from Bessis than I did from Grothendieck's own books. Part of the reason is that it isn't enough simply to hear these ideas; you have to internalize them. And this is where *Mathematica* is indispensable. I hope that this article will help readers gain a better understanding of Bessis's ideas. All the more so because I came across some negative reviews on Goodreads complaining that, for all its promise, the book ostensibly offers no concrete advice. Well, I originally started writing this article purely for my own benefit, as a brief set of notes on *Mathematica*, with an emphasis on practical advice. I hope I've explained his method clearly enough that you'll then be able to read that book with interest, and without getting lost. His writing, is wonderfully lively and engaging. The book is so useful that studying mathematics and physics without having read Bessis is rather like digging a trench with a shovel when you could be using an excavator. At the beginning of the book, the author makes what struck me at the time as a rather audacious claim about magical powers that are supposedly within everyone's reach. I later came to realize that it wasn't audacity at all, but a perfectly realistic assessment, considering that any sufficiently advanced technology is indistinguishable from magic. I even conducted a little experiment of my own, with absolutely amazing results (more on that below).
 
-## EPISTEMOLOGY
+#### EPISTEMOLOGY
 
 Scientific books never describe the actual process of scientific discovery. How exactly did the scientist go about the work? What was going on in the scientist's mind? This esoteric knowledge is invariably kept under seven seals. We are given the results, and that's it. These are handed down to us mere mortals in the form of strict, immutable laws, as though chiseled into stone tablets. You get the impression that all those laws are kept somewhere in the Holy of Holies of Science, not far from the official standards for the kilogram, the meter, the degree Celsius, and the bit of entropy. Urania the Muse reveals the text of the theorem only to the initiated: the priests of science, its laurel-crowned luminaries. It seems, these illustrious people only have to dilligently copy the sacred words down, and enshrine them in impeccably produced books.
 
@@ -18,7 +18,7 @@ In my case this also had produced another effect: I came to believe that any con
 
 So who is this Grothendieck fellow who, along with other ordinary readers, struggles to make his way through learned books? Well, he's an outstanding mathematician, a Fields Medalist, laureate and recipient of many awards. You couldn't ask for a more authoritative voice. Now things are getting interesting. What does he mean? Might he lift the veil a little? In this article, we'll look at the approach to acquiring knowledge that Grothendieck and Bessis describe. It's accessible to anyone and is useful not only for making scientific discoveries but also for understanding the world around us, reading scientific papers, and so on.
 
-## INTEREST
+#### INTEREST
 
 Imagine that you want to make sense of a mathematics book. Sitting there gritting your teeth and plowing through it isn't exactly useless, but it's not terribly productive either. Bessis recounts how he once complained to a friend about how hard he was finding a particular scientific book. His friend replied, “Hasn't anyone told you that nobody reads mathematics books?!” Bessis goes into this in some detail. At the very least, you shouldn't read the book in the order in which it was written.
 
@@ -30,7 +30,7 @@ The famous philosopher (also a venture capitalist) Naval Ravikant, says he reads
 
 The people who wonder about his ability to read so much would typically tell him that they'd gotten stuck on some book. They really ought to finish it, but they just couldn't bring themselves to undertake the ordeal. And Naval's advise to them is very simple: ditch the book without any regret. Read only what interests you here and now. *“Read what you like until you like to read.”* I've come across the same idea in the works of many excellent authors: without genuine interest, you won't get anywhere. It applies to reading, mathematics, learning languages, and any kind of study. Start with something that interests you, and progress will come effortlessly.
 
-## QUESTIONS
+#### QUESTIONS
 
 > “When I'm curious about something, mathematical or otherwise, I question it, without worrying about if my question is perhaps stupid.” — Grothendieck
 
@@ -38,7 +38,7 @@ Don't be embarrassed to ask stupid questions. Approach the subject from differen
 
 Seeking and finding — asking questions and eagerly waiting for the answers — is very simple. It's the most natural activity. Everyone can do it. Otherwise, a child would simply be unable to learn about the world. What holds people back isn't a lack of ability, but a lack of genuine, lively interest and childlike spontaneity. There is no royal road in science. Grothendieck maintains that all scientific discoveries are made in more or less the same way. *"Often the question takes the form of an assertion. I believe my assertion more or less. Often, especially in the early stages of a research project, the assertion is downright false - but you had to make it to be convinced."* Then these assertions become more and more confident, until the truth is discovered.
 
-## ERRORS
+#### ERRORS
 
 So you're investigating something that interests you, and the answers you're getting are not to your liking. They may be incomplete, one-sided, or downright wrong. So, what do you do with such answers? Most people dismiss them. Grothendieck, on the other hand, maintains that even mistakes are enormously valuable; you just have to deal with them properly.
 
@@ -56,7 +56,7 @@ Taking pleasure in identifying mistakes and in working with them is profoundly c
 
 There's another factor at work here, too. People don't like uncertainty, which is one of the reasons they subconsciously try to avoid making mistakes. However, Descartes says that a researcher must be constantly doubting things (Bessis discusses this in detail). In other words, even the absence of mistakes won't spare a researcher from the uncertainty.
 
-## INTUITION
+#### INTUITION
 
 What do you do when you've solved a problem and you understand the logic of the solution, but your intuition is still resisting? The answer strikes you as somehow odd, counterintuitive, unnatural. This is where Bessis comes to the rescue. He starts by referring to Kahneman's *Thinking, Fast and Slow*, in which Kahneman describes what he calls System 1 and System 2 (intuition and logic). Bessis takes Kahneman's model a step further and introduces the concept of System 3: *thinking super-slow*. We can deliberately influence our own intuition and retrain it.
 
@@ -66,7 +66,7 @@ Suppose you've proved a mathematical statement. Logically, you already understan
 
 It's important to understand that you can't simply command yourself to feel differently. All you can do is create the conditions in which your intuition will gradually reorganize itself. If you give your intuition good mental images to work with for long enough and examine them from different angles, sooner or later the conclusion stops feeling alien to you: you begin to feel it. A qualitative leap takes place. What once required a complex chain of logical reasoning becomes perfectly obvious to you.
 
-## THE EXPERIMENT
+#### THE EXPERIMENT
 
 Kahneman and other authors describe studies in which subjects are asked a question. If they answer quickly, they get it wrong; if they're given time to think, they get it right. So apparently intuition gets things wrong and logic gets them right. Sometimes far-reaching conclusions are drawn from this: only logic is correct; intuition should not be trusted; people are irrational in general, and heaven knows what decisions they'd make if left to their own devices! In short, they must be regulated to the hilt, for their own good, of course. However, after reading these books, I started observing the decision-making process in my own head. The results surprised me. In many cases, the following happened: logic said one thing, and intuition didn't like the answer. Naturally, I did what logic told me to do, and the results were disastrous. My intuition often turned out to be right! The reason was that logic cannot, for instance, take every risk into account, especially unknown risks, whereas intuition can. It can simply say, “I don't trust these data, but I have no idea why. I just don't like it, that's all!” In other words, my intuition is much better trained than that of the average test subject, precisely because I'd already been using System 3 even before I read Bessis. That's what got me interested in the subject in the first place. There's a constant dialogue going on between intuition and logic in my head. From time to time I even launch System 4, which does nothing except monitor the thinking process and then report back to me. But I have to activate it by an effort of will; left to its own devices, it mostly sleeps. It's also easy to see why the studies didn't pick up on people like me. If I'm different from everybody else, my data would simply have been drowned out by the overall statistics.
 
@@ -94,7 +94,7 @@ It turned out that sometimes it can be immensely useful simply to look at the pr
 
 So, the results of the experiment exceeded my expectations. I even had the feeling that I'd acquired some kind of supernatural ability, a superpower. Now I can tackle the most complex tasks, things I wouldn't have dared attempt before. If only I'd come across this book thirty-five years ago, just imagine what I might have accomplished! Well, to be honest, I probably wouldn't have understood much of it at the time, or might have overlooked it altogether, because I hadn't yet developed the skills of metacognition. The results of the experiment also made it clear that I'm still at the very beginning of the journey. From here on, I need to pursue this consciously, change my habits, observe the results, analyze them, and, above all, cultivate epistemic humility, which probably can increase one's IQ by double-digit numbers.
 
-## CONCLUSION
+#### CONCLUSION
 
 The story goes that some two thousand years ago, a man came to Rabbi Shammai and demanded that he explain the Torah to him while he stood on one foot (that is, in a matter of minutes). Rabbi Shammai picked up a stick and drove the impudent fellow away. Undeterred, the man went to Rabbi Hillel with the same question. Hillel's reply was something like this: “What is hateful to you, do not do to your neighbor. This is the whole Torah; all the rest is commentary. Now go and study the commentary.”
 
